@@ -11,3 +11,8 @@ Configured enterprise user accounts in Microsoft Entra ID with standardized nami
 Created role-aligned and departmental Security Groups in Microsoft Entra ID (SG-Finance-Users, SG-HR-Users, SG-IT-Helpdesk, SG-Operations-Users, SG-Sales-Users, and SG-Tier1-Helpdesk-Admins) using assigned membership. Grouping identities by department and administrative tier enables scalable Role-Based Access Control (RBAC), least-privilege delegation, and auditable access governance.
 
 ![Entra ID Security Groups](IDENTITY%20ACCESS%20-page4-image1.png)
+---
+## Task 3: Role-Based Access Control (RBAC) & Least Privilege
+Assigned the built-in *Helpdesk Administrator* directory role to user *Thabo Ndlovu* in Microsoft Entra ID (Direct assignment at the Directory / Organization scope). Delegating targeted password-reset privileges instead of granting broad administrative access enforces the principle of least privilege and keeps administrative actions auditable.
+
+![Entra ID Assigned Roles](IDENTITY%20ACCESS%20-page5-image1.png)
