@@ -20,3 +20,10 @@ Delegated password-reset capability to IT Helpdesk user Thabo Ndlovu (Thabo.Ndlo
 ![Entra ID Password Reset Verification](IDENTITY%20ACCESS%20-page5-image2.png)
 
 ![Entra ID Group Membership Scope Check](IDENTITY%20ACCESS%20-page6-image1.png)
+---
+
+## Task 4: Baseline Multi-Factor Authentication (MFA) & Identity Protection
+Hardened tenant-wide sign-in security across all 10 directory user accounts and administrative roles in Microsoft Entra ID without requiring Entra ID P1/P2 Conditional Access licensing. Enabled Security defaults (Default Directory | Properties) and configured baseline authentication method policies (Microsoft Authenticator, Email OTP, and Temporary Access Pass) to enforce MFA registration, block legacy authentication protocols, and protect identities against credential stuffing, password spray, and legacy protocol attacks.
+
+![Entra ID Security Defaults Enabled](IDENTITY%20ACCESS%20-page7-image1.png)
+
