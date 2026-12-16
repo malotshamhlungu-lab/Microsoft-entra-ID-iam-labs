@@ -1,5 +1,5 @@
 # Microsoft-entra-ID-iam-labs
-Hands-on Microsoft Entra ID Identity &amp; Access Management (IAM) labs: RBAC, MFA, SAML 2.0 SSO, JML Lifecycle, and Troubleshooting
+Hands-on Microsoft Entra ID Identity &amp; Access Management (IAM) labs: RBAC, MFA, SAML 2.0 SSO, JML Lifecycle.
 ## Task 1: User Provisioning & Identity Directory Setup
 Configured enterprise user accounts in Microsoft Entra ID with standardized naming conventions, job titles, and departmental attributes. Establishing clean identity attributes forms the foundation for Role-Based Access Control (RBAC), least-privilege enforcement, and Joiner-Mover-Leaver (JML) lifecycle management.
 
