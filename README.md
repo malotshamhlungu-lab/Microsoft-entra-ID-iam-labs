@@ -6,3 +6,8 @@ Configured enterprise user accounts in Microsoft Entra ID with standardized nami
 ![Entra ID User Provisioning 1](IDENTITY%20ACCESS%20-page2-image1.png)
 
 ![Entra ID User Provisioning 2](IDENTITY%20ACCESS%20-page3-image1.png)
+---
+## Task 2: Security Groups & Departmental Access Segmentation
+Created role-aligned and departmental Security Groups in Microsoft Entra ID (SG-Finance-Users, SG-HR-Users, SG-IT-Helpdesk, SG-Operations-Users, SG-Sales-Users, and SG-Tier1-Helpdesk-Admins) using assigned membership. Grouping identities by department and administrative tier enables scalable Role-Based Access Control (RBAC), least-privilege delegation, and auditable access governance.
+
+![Entra ID Security Groups](IDENTITY%20ACCESS%20-page4-image1.png)
