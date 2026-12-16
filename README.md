@@ -34,3 +34,17 @@ Onboarded a non-gallery enterprise application (Company HR Portal (SAML)) into M
 ![Entra ID Company HR Portal SAML Configuration](IDENTITY%20ACCESS%20-page8-image1.png)
 
 ![Entra ID Company HR Portal Scoped User Assignments](IDENTITY%20ACCESS%20-page8-image2.png)
+---
+
+## Task 6: Joiner-Mover-Leaver (JML) Identity Lifecycle & Audit Verification
+Executed complete Joiner, Mover, and Leaver identity lifecycle scenarios in Microsoft Entra ID and verified directory activity in Entra ID Audit logs. Provisioned new starter Lindiwe Mthembu (Lindiwe.Mthembu@malotshamhlungugmail.onmicrosoft.com) into SG-Sales-Users, reassigned Tshepo Mabena from Sales to HR (SG-HR-Users with SG-Sales-Users removed, comparing before and after states), and offboarded Bongani Sithole (Bongani.Sithole@malotshamhlungugmail.onmicrosoft.com) by disabling sign-in, revoking active refresh tokens, and removing group memberships. Checked Entra ID Audit logs to confirm group changes, user updates, token revocation, and account disablement were recorded for privilege-creep prevention and compliance traceability.
+
+![Entra ID Joiner Provisioning - Lindiwe Mthembu](IDENTITY%20ACCESS%20-page10-image1.png)
+
+![Entra ID Mover Before Transfer - Tshepo Mabena in Sales](IDENTITY%20ACCESS%20-page3-image1.png)
+
+![Entra ID Mover After Transfer - Tshepo Mabena in SG-HR-Users](IDENTITY%20ACCESS%20-page10-image2.png)
+
+![Entra ID Leaver Account Offboarding - Bongani Sithole](IDENTITY%20ACCESS%20-page11-image1.png)
+
+![Entra ID Directory Audit Logs Verification](IDENTITY%20ACCESS%20-page11-image2.png)
