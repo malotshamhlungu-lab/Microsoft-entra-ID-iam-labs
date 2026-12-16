@@ -26,4 +26,11 @@ Delegated password-reset capability to IT Helpdesk user Thabo Ndlovu (Thabo.Ndlo
 Hardened tenant-wide sign-in security across all 10 directory user accounts and administrative roles in Microsoft Entra ID without requiring Entra ID P1/P2 Conditional Access licensing. Enabled Security defaults (Default Directory | Properties) and configured baseline authentication method policies (Microsoft Authenticator, Email OTP, and Temporary Access Pass) to enforce MFA registration, block legacy authentication protocols, and protect identities against credential stuffing, password spray, and legacy protocol attacks.
 
 ![Entra ID Security Defaults Enabled](IDENTITY%20ACCESS%20-page7-image1.png)
+---
 
+## Task 5: Enterprise Application Integration & SAML Single Sign-On (SSO)
+Onboarded a non-gallery enterprise application (Company HR Portal (SAML)) into Microsoft Entra ID and configured SAML 2.0 single sign-on using Entity ID https://hrportal.malotshamhlungu.local, Reply URL https://hrportal.malotshamhlungu.local/saml/acs, and user attribute claims (user.givenname and user.surname). Scoped direct user access strictly to HR personnel (Kabelo Mokoena and Naledi Molefe) and IT administration (Thabo Ndlovu) to eliminate separate application passwords, centralize identity governance, and block unauthorized departments from HR systems.
+
+![Entra ID Company HR Portal SAML Configuration](IDENTITY%20ACCESS%20-page8-image1.png)
+
+![Entra ID Company HR Portal Scoped User Assignments](IDENTITY%20ACCESS%20-page8-image2.png)
