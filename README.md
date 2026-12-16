@@ -12,7 +12,11 @@ Created role-aligned and departmental Security Groups in Microsoft Entra ID (SG-
 
 ![Entra ID Security Groups](IDENTITY%20ACCESS%20-page4-image1.png)
 ---
-## Task 3: Role-Based Access Control (RBAC) & Least Privilege
-Assigned the built-in *Helpdesk Administrator* directory role to user *Thabo Ndlovu* in Microsoft Entra ID (Direct assignment at the Directory / Organization scope). Delegating targeted password-reset privileges instead of granting broad administrative access enforces the principle of least privilege and keeps administrative actions auditable.
+## Task 3: Enforcing Least Privilege with Admin Roles (RBAC)
+Delegated password-reset capability to IT Helpdesk user Thabo Ndlovu (Thabo.Ndlovu) by assigning the built-in Helpdesk Administrator role in Microsoft Entra ID without granting full administrative control. After completing MFA sign-in in a separate session, verified password reset access on Sarah Finance and confirmed group management actions (such as viewing members in SG-Sales-Users: Amahle Nkosi and Tshepo Mabena) remained appropriately scoped under the Principle of Least Privilege (PoLP).
 
-![Entra ID Assigned Roles](IDENTITY%20ACCESS%20-page5-image1.png)
+![Entra ID Helpdesk Administrator Role Assignment](IDENTITY%20ACCESS%20-page5-image1.png)
+
+![Entra ID Password Reset Verification](IDENTITY%20ACCESS%20-page5-image2.png)
+
+![Entra ID Group Membership Scope Check](IDENTITY%20ACCESS%20-page6-image1.png)
